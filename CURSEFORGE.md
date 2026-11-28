@@ -15,19 +15,21 @@ It pairs [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree)
 ## What you get
 
 - Taming XP from your animals. Feeding pays a little, harvesting what they give pays more, and breeding pays the most. Fighting beside them pays a little.
-- Three quests for reaching Taming 5, 25 and 60: First Bond, Companion Keeper and Beastmaster, each paying Taming XP.
-- Two daily quests, one for breeding and one for feeding and harvesting, and a weekly one, Master of Husbandry.
+- Three quests for reaching Taming 5, 25 and 60: First Bond, Companion Keeper and Beastmaster, each paying Taming XP sized to the level it's made for.
+- Two daily quests, one for breeding and one for feeding and harvesting, and a weekly one, Master of Husbandry. Their Taming XP grows with your level.
 - 19 achievements for leveling, breeding, feeding, harvesting and fighting beside your animals, up to Grandmaster Tamer at Taming 100 and Living Legend at 25,000 animals bred.
-- An XP boost at Taming 15, 50 and 100, waiting on the skill's Rewards page for you to collect. The one at 100 boosts every skill.
+- An XP boost at Taming 15, 50 and 100, waiting for you to collect. The one at 100 boosts every skill.
 
 ## Requirements
 
-- A Hytale Update 7 server, [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) (1.7.1 or newer) and [Ziggfreed's CommonLib](https://www.curseforge.com/hytale/mods/ziggfreeds-commonlib) (2.3.0 or newer)
+- A Hytale Update 7 server, [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) (2.0.0 or newer) and [Ziggfreed's CommonLib](https://www.curseforge.com/hytale/mods/ziggfreeds-commonlib) (3.0.0 or newer)
 - [Alec's Animal Husbandry](https://www.curseforge.com/hytale/mods/alecs-animal-husbandry)
+
+An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
 
 ## Install
 
-Drop the pack into your server's `Mods/` folder next to MMO Skill Tree and Alec's Animal Husbandry, then restart. Server owners can change any Taming XP value in `mods/mmoskilltree/xp-maps.json`.
+Drop the pack into your server's `Mods/` folder next to MMO Skill Tree and Alec's Animal Husbandry, then restart. Server owners retune what feeding, harvesting and breeding pay on the XP Sources screen in `/zigadmin`, and what the quests pay on XP Prices.
 
 ---
 
@@ -40,5 +42,7 @@ Questions or suggestions? Join the [Discord](https://discord.gg/5NFdZsUxHZ) or l
 Patch notes for every version are on [GitHub](https://github.com/arfemia/MMOSkillTamingPack/tree/main/patch-notes).
 
 **Support Development:** [Ko-fi](https://ko-fi.com/ziggfreed)
+
+Made by Ziggfreed, by [Wintergreen Solutions LLC](https://wintergreen-solutions.com).
 
 _MMO Skill Tree is not affiliated with Hypixel Studios or Hytale._
