@@ -8,9 +8,10 @@ quests, achievements, and level rewards.
 - A Hytale Update 7 server.
 - MMO Skill Tree (the main mod), 2.0.0 or newer, with Ziggfreed's CommonLib 3.0.0
   or newer, the library it already requires.
-- Alec's Animal Husbandry (the companion mod). It runs on the Alec's Tamework
-  API, which is what the Taming skill reads, so the Taming skill turns on
-  automatically when Animal Husbandry is installed and stays hidden otherwise.
+- Alec's Animal Husbandry (the companion mod), for this pack's quests and
+  achievements: they count its companions' feeding, harvesting, breeding and
+  fighting, and stay hidden without it. The Taming skill itself levels on every
+  server, from feeding, taming, milking and shearing the game's own animals.
 
 ## Install
 
@@ -43,7 +44,7 @@ The script is self-contained and cross-platform (`pwsh ./build.ps1` works on mac
 
 ## Tuning
 
-What your companions' feeding, harvesting, breeding and combat pay Taming ships
+What feeding, taming, harvesting, breeding and a companion's combat pay Taming ships
 with MMO Skill Tree itself, as its `Mmo_Taming_Xp` XP source: retune a row on the
 XP Sources screen of `/zigadmin`, and set it to `0` to turn it off. What this
 pack's quests and achievements pay is minutes of play, priced by a row of the XP
