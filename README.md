@@ -5,7 +5,7 @@ quests, achievements, and level rewards.
 
 ## Requirements
 
-- A Hytale Update 7 server.
+- A Hytale Update 8 (0.8.x) server. The pack won't load on Update 7.
 - MMO Skill Tree (the main mod), 2.0.0 or newer, with Ziggfreed's CommonLib 3.0.0
   or newer, the library it already requires.
 - Alec's Animal Husbandry (the companion mod), for this pack's quests and

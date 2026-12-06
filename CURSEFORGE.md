@@ -22,7 +22,7 @@ It pairs [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree)
 
 ## Requirements
 
-- A Hytale Update 7 server, [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) (2.0.0 or newer) and [Ziggfreed's CommonLib](https://www.curseforge.com/hytale/mods/ziggfreeds-commonlib) (3.0.0 or newer)
+- A Hytale Update 8 (0.8.x) server (the pack won't load on Update 7), [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) (2.0.0 or newer) and [Ziggfreed's CommonLib](https://www.curseforge.com/hytale/mods/ziggfreeds-commonlib) (3.0.0 or newer)
 - [Alec's Animal Husbandry](https://www.curseforge.com/hytale/mods/alecs-animal-husbandry)
 
 An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
