@@ -6,15 +6,16 @@ quests, achievements, and level rewards.
 ## Requirements
 
 - A Hytale Update 7 server.
-- MMO Skill Tree (the main mod), 1.7.1 or newer, with Ziggfreed's CommonLib 2.3.0
+- MMO Skill Tree (the main mod), 2.0.0 or newer, with Ziggfreed's CommonLib 3.0.0
   or newer, the library it already requires.
-- Alec's Animal Husbandry (the companion mod). It runs on the Alec's Tamework
-  API, which is what the Taming skill reads, so the Taming skill turns on
-  automatically when Animal Husbandry is installed and stays hidden otherwise.
+- Alec's Animal Husbandry (the companion mod), for this pack's quests and
+  achievements: they count its companions' feeding, harvesting, breeding and
+  fighting, and stay hidden without it. The Taming skill itself levels on every
+  server, from feeding, taming, milking and shearing the game's own animals.
 
 ## Install
 
-1. Drop `MMOSkillTamingPack-1.2.2.zip` into your server's `Mods/` folder
+1. Drop `MMOSkillTamingPack-1.3.0.zip` into your server's `Mods/` folder
    (alongside the MMO Skill Tree jar and Alec's Animal Husbandry).
 2. Restart the server.
 
@@ -29,15 +30,11 @@ The script is self-contained and cross-platform (`pwsh ./build.ps1` works on mac
 
 ## What it adds
 
-- A Taming XP map so your companions' feeding, harvesting, breeding, and combat
-  grant Taming experience. Feeding is a small steady trickle, harvesting is
-  medium, breeding gives the most, combat is kept low, and damage taken is off
-  by default.
 - Progression quests (First Bond, Companion Keeper, Beastmaster) that grant
-  Taming XP boosts.
-- Repeatable daily and weekly quests: a daily breeding goal, a daily companion-care
-  goal (feeding and harvesting), and a weekly husbandry goal, each granting flat
   Taming XP.
+- Repeatable daily and weekly quests: a daily breeding goal, a daily companion-care
+  goal (feeding and harvesting), and a weekly husbandry goal, each paying Taming XP
+  that grows with your Taming level.
 - Achievements for every companion activity: a four-tier "Tamer" level chain (to
   Grandmaster at Taming 100), a five-tier breeding chain (to 25,000 bred) plus a
   1,000,000 lifetime-XP "Bloodline" milestone, and three-tier chains for feeding
@@ -47,5 +44,8 @@ The script is self-contained and cross-platform (`pwsh ./build.ps1` works on mac
 
 ## Tuning
 
-Server owners can retune every Taming XP value by editing the `TAMING` block in
-`mods/mmoskilltree/xp-maps.json`. Set a source to `0` to turn it off.
+What feeding, taming, harvesting, breeding and a companion's combat pay Taming ships
+with MMO Skill Tree itself, as its `Mmo_Taming_Xp` XP source: retune a row on the
+XP Sources screen of `/zigadmin`, and set it to `0` to turn it off. What this
+pack's quests and achievements pay is minutes of play, priced by a row of the XP
+price table: retune those on the XP Prices screen.
