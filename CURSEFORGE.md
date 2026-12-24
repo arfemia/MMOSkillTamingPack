@@ -29,7 +29,7 @@ An older copy of the pack is left out of a 2.0 server, and the log says which ve
 
 ## Install
 
-Drop the pack into your server's `Mods/` folder next to MMO Skill Tree and Alec's Animal Husbandry, then restart. Server owners retune what feeding, harvesting and breeding pay on the XP Sources screen in `/zigadmin`, and what the quests pay on XP Prices.
+Drop the pack into your server's `Mods/` folder next to MMO Skill Tree and Alec's Animal Husbandry, then restart. In a singleplayer world you already have, also switch them on in that world's Mods tab, since Hytale leaves a newly added mod off until you do; a dedicated server does it for you. Server owners retune what feeding, harvesting and breeding pay on the XP Sources screen in `/zigadmin`, and what the quests pay on XP Prices.
 
 ---
 
