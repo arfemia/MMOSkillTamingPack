@@ -19,6 +19,9 @@ quests, achievements, and level rewards.
    (alongside the MMO Skill Tree jar and Alec's Animal Husbandry).
 2. Restart the server.
 
+Singleplayer is different for a world you already made: Hytale leaves a newly added mod off there, so
+enable it in that world's Mods tab. A dedicated server enables it without asking.
+
 ## Build (from source)
 
 ```powershell
